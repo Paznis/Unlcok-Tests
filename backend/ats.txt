@@ -1,0 +1,8 @@
+yes
+no
+Maybe
+I dont know
+3001
+what time?
+I understand
+Ok
